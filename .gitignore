@@ -1,0 +1,11 @@
+# Node / Vue / IDE
+node_modules/
+.vscode/
+.DS_Store
+
+# Docker
+db_data/
+*.log
+
+# PHP / Bitrix
+/local/php_sessions/
